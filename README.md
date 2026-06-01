@@ -112,9 +112,9 @@ VITE_API_URL=http://localhost:8000
 
 ## Deployment
 
-- **Backend**: Render / Railway / Fly.io
-- **Frontend**: Vercel / Netlify
-- **Docker Image**: `docker pull YOUR_USERNAME/inventory-backend`
+- **Backend**: https://inventory-backend-tdz6.onrender.com
+- **Frontend**: https://inventory-system-five-beta.vercel.app/
+- **Docker Image**: https://hub.docker.com/r/aviral899978/inventory-system/tags
 
 ## License
 
